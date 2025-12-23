@@ -2,7 +2,6 @@ import streamlit as st
 import time
 from openai import OpenAI
 
-# 🔑 Add your API key
 client = OpenAI(api_key="YOUR_API_KEY")
 
 st.set_page_config(page_title="StudyBuddy AI", page_icon="🤖")
